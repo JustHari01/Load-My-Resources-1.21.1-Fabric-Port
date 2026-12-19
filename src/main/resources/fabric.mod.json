@@ -12,7 +12,8 @@
   "contributors": [],
   "contact": {
     "homepage": "https://github.com/JustHari01/Load-My-Resources-1.21.1-Fabric-Port",
-    "sources": "https://github.com/JustHari01/Load-My-Resources-1.21.1-Fabric-Port/issues"
+    "sources": "https://github.com/JustHari01/Load-My-Resources-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Load-My-Resources-1.21.1-Fabric-Port/issues"
   },
   "license": "GPL-3.0-only",
   "icon": "assets/loadmyresources/icon.png",
